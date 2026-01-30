@@ -1,0 +1,11 @@
+aiohttp
+beautifulsoup4
+lxml
+selenium
+webdriver-manager
+pycountry
+geotext
+geonamescache
+dateparser
+unidecode
+requests
